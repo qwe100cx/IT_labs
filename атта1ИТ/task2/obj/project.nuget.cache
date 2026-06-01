@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "zaJgqEP41C4=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\qwe10\\Документы\\IT_labs\\атта1ИТ\\task2\\Task2App.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\qwe10\\.nuget\\packages\\microsoft.netcore.app.ref\\9.0.14\\microsoft.netcore.app.ref.9.0.14.nupkg.sha512",
+    "C:\\Users\\qwe10\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\9.0.14\\microsoft.windowsdesktop.app.ref.9.0.14.nupkg.sha512",
+    "C:\\Users\\qwe10\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\9.0.14\\microsoft.aspnetcore.app.ref.9.0.14.nupkg.sha512",
+    "C:\\Users\\qwe10\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\9.0.14\\microsoft.netcore.app.host.win-x64.9.0.14.nupkg.sha512"
+  ],
+  "logs": []
+}
